@@ -3,7 +3,7 @@
 Type: CardRails post (with image made by us) + Substack issue. Free for everyone.
 
 ## Published
-- Substack: issue published 2026-12-17 ~17:14 UTC (link to be added when the CardRails Substack is set up)
+- Substack: first published 2026-12-17 ~17:14 UTC; republished on the CardRails Substack 2026-12-19: https://cardrails.substack.com/p/stablecoin-cards-hit-about-1b-a-month ("came out today" changed to "came out on Dec 17")
 - CardRails post: https://x.com/CardRails/status/2133612593071989010 (2026-12-17 17:17:37 UTC)
 - CardRails self-reply with the Substack link: https://x.com/CardRails/status/2133612688349823235
 

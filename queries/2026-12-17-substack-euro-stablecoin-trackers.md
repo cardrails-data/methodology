@@ -1,6 +1,6 @@
 # 2026-12-17 Substack issue: The biggest euro stablecoin depends on which tracker you ask (CardRails)
 
-Published 2026-12-17 7:47 PM ET, free for everyone (link to be added when the CardRails Substack is set up)
+First published 2026-12-17 7:47 PM ET, free for everyone. Republished on the CardRails Substack 2026-12-19: https://cardrails.substack.com/p/the-biggest-euro-stablecoin-depends ("7,399 holders today" changed to "on Dec 17")
 
 ## Sources
 - EBA Report on Stablecoin Market Developments, EBA/REP/2026/24 (Dec 1, 2026, data Sept 30). Report text: 45 EMTs, 21 EMIs + 4 credit institutions, 24 EUR, 16 observable, euro ~1%, USDC "more than 95%", global >$305B (from ~$200B end-2024). Chart values 95.03% / 3.77% / 0.68% as relayed by several outlets. See queries/2026-12-17-eba-mica-emt-share.md.
