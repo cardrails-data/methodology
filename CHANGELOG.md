@@ -4,6 +4,7 @@ One line per change. Newest first.
 
 | Date (UTC) | Change |
 |---|---|
+| 2026-12-21 | CardRails post (~08:25 UTC / 3:25 AM ET, posted directly, with image): Laso Finance was the top x402 seller by dollars on x402scan, past 7 days: $49,820 on 39 payments (~$1,277 each, 18% of $274,211). Prepaid cards, push-to-card, gift cards and Venmo/PayPal payouts sold over x402. Card issuer and fees not stated by Laso. Pull note: queries/2026-12-21-laso-x402-prepaid-cards.md |
 | 2026-12-21 | Back-fill: pull notes for the CardRails posts from Dec 19 17:29 UTC to Dec 20 19:45 UTC, plus replies from Dec 19 11:00 UTC on, were missing and were added today from the published posts. Each back-filled note says so and that the raw pull time wasn't logged. |
 | 2026-12-21 | CardRails Substack issue published 00:54 UTC (Dec 20, 7:54 PM ET), paid subscribers with free preview: "Fiserv is cutting a debit network. Amex is building one." Same sources as queries/2026-12-21-fiserv-star-accel-amex.md. Before publishing, two claims neither source supports were cut. |
 | 2026-12-21 | CardRails post scheduled in X for Dec 20, 9:37 PM ET: USDT $170.14B vs $186.37B a year ago (-8.7%), USDC $69.32B vs $77.13B (-10.1%) (DefiLlama, our math); USDC ramps 376.9K wallets Dec 1-18, more than all of November, $2.95B (Paymentscan). Image made by us. Pull note queries/2026-12-21-usdc-usdt-supply-ramps.md |
