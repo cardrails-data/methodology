@@ -4,6 +4,7 @@ One line per change. Newest first.
 
 | Date (UTC) | Change |
 |---|---|
+| 2026-12-22 | CardRails Substack issue published 18:59 UTC (1:59 PM ET), paid, paywall after a two-paragraph opening: "Circle may owe up to $600M in stock. The share count isn't set yet." Tazapay $400M and Variational joint venture up to $200M, both priced at closing; 8.0M shares at $75.22 vs 13.0M at $46.18 (our math). https://cardrails.substack.com/p/circle-may-owe-up-to-600m-in-stock . Pull note: queries/2026-12-22-substack-circle-600m-stock.md |
 | 2026-12-22 | CardRails replies (6, ~18:46-18:48 UTC / ~1:46-1:48 PM ET): @CoinDesk, @fintechfrank, @br9ay (Circle 8-K, Arc supply), @Dipdas2001 (Birdeye $11B card spend through Dec 5), @swipeflation (Fed 2024 debit interchange $0.23 / $0.51), @BYHAMMOUD (Canada Real-Time Rail). Pull note: queries/2026-12-22-cardrails-replies-afternoon.md |
 | 2026-12-22 | CardRails post scheduled in X for Dec 22, 4:38 PM ET, with image: Pix count record Dec 18 (331.3M); value record is Nov 30 (R$231.6B), not Dec 18 (R$220.7B); Dec 1-21 +16% count, +23% value YoY (BCB daily series, our math). Pull note: queries/2026-12-22-pix-dec18-record.md |
 | 2026-12-22 | CardRails post (18:45 UTC / 1:45 PM ET, posted directly, with image): Circle's $300M Variational commitment, $100M cash plus up to $200M in new Class A stock or cash (8-K, Dec 22); $200M+ USDC expected on Arc vs about $1.93B there now (DefiLlama). https://x.com/CardRails/status/2135446426943689209 . Pull note: queries/2026-12-22-circle-variational.md |
