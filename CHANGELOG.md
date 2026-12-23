@@ -4,6 +4,8 @@ One line per change. Newest first.
 
 | Date (UTC) | Change |
 |---|---|
+| 2026-12-23 | CardRails Substack issue published 13:57 UTC (8:57 AM ET), paid, paywall after a two-paragraph opening: "Visa said 4.2%. Now it says 2.5%. It's the same holiday season." https://cardrails.substack.com/p/visa-said-42-now-it-says-25-its-the . Pull note: queries/2026-12-23-holiday-numbers-revised.md |
+| 2026-12-23 | CardRails post (13:50 UTC / 8:50 AM ET, posted directly, with image): Visa's 2025 holiday growth went from 4.2% as first reported to 2.5% now; Mastercard's went from 3.9% to 4.2%. https://x.com/CardRails/status/2135734866363968518 . Pull note: queries/2026-12-23-holiday-numbers-revised.md |
 | 2026-12-23 | CardRails replies (5, 13:39-13:41 UTC / 8:39-8:41 AM ET): @Hedgeye (Visa 5.0% vs Mastercard 5.7%), @hazlijohar (Stripe Malaysia in-person pricing from Feb 1, 2027, per a customer email), @xyzvikram102030 (Paymentscan 2026 total about $11.9B, our math), @Riley_DeFi (Visa FY2026 annual report), @ThePaypers (Swish, November). 5 new follows, plus 10 like + follow. Pull note: queries/2026-12-23-holiday-spending-and-swish.md |
 | 2026-12-23 | CardRails post scheduled in X for Dec 23, 11:25 AM ET, with image: Stripe joins Swish as a participant; Swish did 101.7M payments and SEK 57.8B in November, Black Week record SEK 22.9B. Pull note: queries/2026-12-23-holiday-spending-and-swish.md |
 | 2026-12-23 | CardRails post (13:38 UTC / 8:38 AM ET, posted directly, with image): US holiday spending growth, Visa vs Mastercard: total 5.0% vs 5.7%, online 9.8% vs 13.7%, in store 3.2% vs 2.9%; electronics categories differ. https://x.com/CardRails/status/2135731853097341231 . Pull note: queries/2026-12-23-holiday-spending-and-swish.md |
