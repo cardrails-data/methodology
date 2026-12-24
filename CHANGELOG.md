@@ -4,6 +4,7 @@ One line per change. Newest first.
 
 | Date (UTC) | Change |
 |---|---|
+| 2026-12-24 | CardRails post (12:54 UTC / 7:54 AM ET, posted directly, with image): Korean exporters have no legal way to take stablecoins as payment (ETNews); foreign exchange law amendment for cross-border stablecoin transactions planned for the second half of 2027. https://x.com/CardRails/status/2136082994507178206 . Pull note: queries/2026-12-24-korea-stablecoin-exports.md |
 | 2026-12-24 | CardRails replies (4): @CNBCTV18Live, @cuysheffield, @Thaovy19T, @0xluckywiz. 7 new follows. Pull note: queries/2026-12-24-ireland-card-spending.md |
 | 2026-12-24 | CardRails post scheduled in X for Dec 24, 10:26 AM ET, with image: Irish card spending -3.2% YoY in October, financial services -37% (down €792M), domestic without that category +7.4%, contactless +14%. Pull note: queries/2026-12-24-ireland-card-spending.md |
 | 2026-12-24 | CardRails Substack issue published 07:22 UTC (2:22 AM ET), paid, paywall after a two-paragraph opening: "India's UPI fee would hit 4% of payments and two-thirds of the money. It's stuck." https://cardrails.substack.com/p/indias-upi-fee-would-hit-4-of-payments . Pull note: queries/2026-12-24-upi-merchant-fee.md |
