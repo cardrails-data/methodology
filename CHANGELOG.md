@@ -4,6 +4,7 @@ One line per change. Newest first.
 
 | Date (UTC) | Change |
 |---|---|
+| 2026-12-25 | CardRails Substack issue published 04:00 UTC (Dec 24, 11:00 PM ET), paid, paywall after a two-paragraph opening: Stablecoin cards set a record in November. One company card did a lot of it. Adds daily averages: Slash was 48% of the November increase on monthly totals, 33% per day. https://cardrails.substack.com/p/stablecoin-cards-set-a-record-in . Pull note: queries/2026-12-25-stablecoin-cards-november.md |
 | 2026-12-25 | CardRails post scheduled in X for Dec 24, 11:46 PM ET (04:46 UTC Dec 25), with image: the $114 average stablecoin card payment in November mixes single payments with batch settlements; KAST 31 transactions on $118.1M, Slash and Karta 30 each; about $96 without those three (Paymentscan, our math). Pull note: queries/2026-12-25-stablecoin-cards-november.md |
 | 2026-12-25 | CardRails replies (3, 03:49-03:50 UTC / Dec 24, 10:49-10:50 PM ET): @k3argo (Slash growth), @Paymentscan (Plasma One June and July cohorts), @wallstreetbets (USDT supply a year ago, DefiLlama). Pull note: queries/2026-12-25-stablecoin-cards-november.md |
 | 2026-12-25 | CardRails post (03:44 UTC / Dec 24, 10:44 PM ET, posted directly, with image): Slash added $46M of the $96M November increase in stablecoin card spend; market growth 6.9%, or 3.6% without Slash (Paymentscan, our math). https://x.com/CardRails/status/2136307034408518070 . Pull note: queries/2026-12-25-stablecoin-cards-november.md |
