@@ -2,7 +2,7 @@
 
 Account: @CardRails.
 
-- Post 1, posted 2026-12-25 03:44 UTC / Dec 24, 10:44 PM ET, with image: https://x.com/CardRails/status/2136307034408518070
+- Post 1, posted 2026-12-25 03:44 UTC / Dec 24, 10:44 PM ET, with image: https://x.com/CardRails/status/2136307034408518070 . It used monthly totals (nearly half of the growth, RedotPay slipped) without adjusting for October's extra day, so it was deleted at ~04:05 UTC and replaced at 04:09 UTC / Dec 24, 11:09 PM ET with daily averages (a third of the growth, RedotPay flat): https://x.com/CardRails/status/2136313383989252244
 - Post 2, scheduled in X for 2026-12-25 04:46 UTC / Dec 24, 11:46 PM ET, with image. Link to be added once it's live.
 
 ## Source
