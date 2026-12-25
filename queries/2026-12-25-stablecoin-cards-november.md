@@ -41,3 +41,28 @@ Paymentscan, read 2026-12-25 ~03:40 UTC: https://paymentscan.xyz/cards , the pro
 - @k3argo: Slash $16.2M to $62.5M, from the table above.
 - @Paymentscan: Plasma One cohorts still spending by month four, June 71% of 7,921 and July 55% of 7,856. Read from the chart in Paymentscan's Dec 24 post.
 - @wallstreetbets: USDT supply $186.37B a year earlier (DefiLlama), from queries/2026-12-21-usdc-usdt-supply-ramps.md
+
+## Substack issue, published 2026-12-25 04:00 UTC / Dec 24, 11:00 PM ET
+
+https://cardrails.substack.com/p/stablecoin-cards-set-a-record-in
+
+Daily averages (our math). October has 31 days and November has 30, so these differ from the monthly changes above.
+
+| Program | Oct per day | Nov per day | Change |
+|---|---|---|---|
+| All programs | $44.65M | $49.33M | +10.5% |
+| All programs without Slash | $44.12M | $47.25M | +7.1% |
+| RedotPay | $13.66M | $13.80M | +1.0% |
+| EtherFi | $4.58M | $4.97M | +8.6% |
+| KAST | $3.90M | $3.94M | +0.9% |
+| Wirex One | $1.77M | $2.28M | +29% |
+| Slash | $0.52M | $2.08M | 4x |
+| Karta | $1.73M | $1.69M | -2.3% |
+
+Slash share of the increase: 48% on monthly totals, 33% on daily averages. Post 1 uses monthly totals. RedotPay's monthly drop is mostly the shorter month.
+
+September, for the prior-month rate: $1.242B total and $14.19M for Slash, or $40.93M per day without Slash. October was up 7.8% on that basis.
+
+Rain (https://paymentscan.xyz/companies/rain/cards): $594.0M in October, $674.8M in November, 45.6% of all tracked card spend. Slash was 57% of the $80.8M increase. $202M came from programs Paymentscan doesn't name. Paymentscan says it hasn't confirmed its method with Rain.
+
+Slash launch date: press release, April 30, 2026 (Business Wire).
